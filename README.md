@@ -92,6 +92,7 @@
 | [0986-interval-list-intersections](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0986-interval-list-intersections) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2404-most-frequent-even-element](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
@@ -157,11 +158,13 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Math
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2607-make-k-subarray-sums-equal) |
 ## String
 |  |
@@ -251,6 +254,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2607-make-k-subarray-sums-equal) |
 ## Prefix Sum
 |  |
@@ -273,4 +277,8 @@
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0986-interval-list-intersections) |
+## Combinatorics
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 <!---LeetCode Topics End-->
