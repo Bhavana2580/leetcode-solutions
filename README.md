@@ -94,6 +94,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2395-find-subarrays-with-equal-sum) |
+| [2399-check-distances-between-same-letters](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
@@ -180,6 +181,7 @@
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2399-check-distances-between-same-letters](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Greedy
@@ -219,6 +221,7 @@
 | [0049-group-anagrams](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2395-find-subarrays-with-equal-sum) |
+| [2399-check-distances-between-same-letters](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2615-sum-of-distances](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2615-sum-of-distances) |
