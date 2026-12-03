@@ -172,6 +172,7 @@
 | [0048-rotate-image](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2607-make-k-subarray-sums-equal) |
 ## String
 |  |
@@ -193,6 +194,7 @@
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2607-make-k-subarray-sums-equal) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Linked List
