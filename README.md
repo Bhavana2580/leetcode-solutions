@@ -99,6 +99,7 @@
 | [2404-most-frequent-even-element](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2607-make-k-subarray-sums-equal) |
 | [2615-sum-of-distances](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2615-sum-of-distances) |
@@ -150,6 +151,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -279,6 +281,7 @@
 |  |
 | ------- |
 | [2404-most-frequent-even-element](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Backtracking
 |  |
 | ------- |
