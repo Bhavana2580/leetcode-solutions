@@ -92,6 +92,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0986-interval-list-intersections) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -151,6 +152,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Bhavana2580/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
@@ -162,6 +164,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0832-flipping-an-image](https://github.com/Bhavana2580/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Bhavana2580/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Simulation
 |  |
 | ------- |
